@@ -1,0 +1,33 @@
+body {
+    background-color: lightgray;
+}
+
+.header {
+    background-color: rgb(105, 150, 135);
+
+
+}
+
+.side-bar {
+    background-color: rgb(171, 214, 171);
+    padding: 20px;
+    margin-right: 10px;
+    
+}
+
+.main-content {
+    background-color: rgb(101, 160, 200);
+}
+
+.footer {
+    background-color: rgb(80, 80, 125);
+}
+
+.entire-page {
+    max-width: 600px;
+    margin: auto;
+}
+
+.middle-content {
+    display: flex;
+}
